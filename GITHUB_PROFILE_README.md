@@ -59,6 +59,6 @@ São Paulo, Brazil → Remote/Hybrid
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/wendeelm/  
-- Email: <EMAIL> (placeholder)  
+- Email: wendeelmarinho@gmail.com  
 - CV repo: https://github.com/WendeelMarinho/cv  
 - Website: <WEBSITE_URL> (placeholder)

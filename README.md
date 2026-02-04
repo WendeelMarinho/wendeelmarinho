@@ -162,8 +162,8 @@ Innovativa Tecnologia — Fullstack Developer (Jun 2017 — Dec 2022)
 
 **Contact**
 
-- Email: <EMAIL> (placeholder)
-- Phone: <PHONE> (placeholder)
+- Email: wendeelmarinho@gmail.com (placeholder)
+- Phone: +55 11 91124-2062 (placeholder)
 - LinkedIn: https://www.linkedin.com/in/wendeelm/
 - Portfolio: <https://your-portfolio.example> (placeholder)
 
@@ -329,8 +329,8 @@ Impact bullets (selective):
 
 **Contact**
 
-- Email: <EMAIL> (placeholder)
-- Phone: <PHONE> (placeholder)
+- Email: wendeelmarinho@gmail.com (placeholder)
+- Phone: +55 11 91124-2062 (placeholder)
 - LinkedIn: https://www.linkedin.com/in/wendeelm/
 - Portfolio: <https://your-portfolio.example> (placeholder)
 
