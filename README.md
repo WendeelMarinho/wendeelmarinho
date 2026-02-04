@@ -1,8 +1,180 @@
 Wendeel Marinho — Product & Engineering Leader (CTO / Tech Lead) 🚀
 
-> Architecting scalable platforms, driving product delivery, and leading engineering teams to measurable impact.
+> Architecting scalable platforms, driving product delivery and operational excellence. Open to CTO / Head of Product / Tech Lead roles.
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-F95321?logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI--CD-blue) ![APIs](https://img.shields.io/badge/APIs-lightgrey) ![Data/AI](https://img.shields.io/badge/Data%2FAI-purple)
+
+---
+
+**Executive Summary (EN)**
+
+- Product & Engineering leader who designs resilient architectures, drives product delivery, and scales teams and platforms to production-grade reliability.
+
+**Resumo Executivo (PT-BR)**
+
+- Líder de Produto & Engenharia com foco em arquitetura, entrega orientada a métricas e governança técnica para plataformas de alta disponibilidade.
+
+---
+
+**Core Offerings**
+
+- Architecture & Scalability — multi-tenant systems, tenancy isolation, RBAC, feature-gating.
+- Product execution & delivery — roadmaps, OKRs, prioritization, and shipping measurable outcomes.
+- Engineering excellence — CI/CD, observability, incident response, and SLO-driven reliability.
+- Integrations & platforms — event-driven integration layers, webhooks, queues, connectors.
+- Team leadership & governance — hiring, mentoring, code standards, and cross-functional alignment.
+
+---
+
+**Selected Work / Case Studies**
+
+Scalegrid — Chief Technology Officer | Tech Lead / Senior Engineer (Feb 2025 — present, São Paulo / Remote)
+
+- What: Modular, multi-tenant B2B management SaaS with an add-on marketplace and plan-based module activation.
+- Role: Owned product architecture, core platform design and delivery across modules.
+- Stack: Node.js, Laravel integrations, PostgreSQL, Redis, Docker, AWS
+- Highlights:
+  - Designed tenant isolation, RBAC, audit trail and feature-gating for account-level governance.
+  - Implemented event-driven integrations layer (webhooks + connectors) for external sync and automation.
+  - Delivered cross-module primitives (Projects, CRM, Accounting, HRM, POS) ensuring data integrity and reporting.
+  - Built real-time internal collaboration (direct/group messaging) with attachment handling.
+  - Implemented subscription & billing flows for modular monetization and tier controls.
+  - Instituted CI/CD, structured logging and operational visibility for safe releases.
+- Impact:
+  - Enabled marketplace-based upsell and modular revenue paths (placeholder).
+  - Reduced release incident rate by (ex.: X%) (placeholder).
+
+RemédiosJÁ — Founder / CTO (Mar 2023 — present, São Paulo / Remote)
+
+- What: Pharmacy delivery marketplace (multi-app: Client, Merchant, Courier) operating across multiple cities.
+- Role: Founder; led product, architecture, engineering and operations.
+- Stack: Laravel, Vue, Flutter, Firebase, MySQL, Docker, AWS
+- Highlights:
+  - Architected end-to-end marketplace: mobile apps + admin panels + APIs.
+  - Delivered 3 mobile apps and admin panels covering catalog, checkout, routing, refunds and support.
+  - Built multi-tenant / multi-zone rules, store availability and catalog governance per merchant.
+  - Integrated payment gateways, Firebase auth/FCM, geolocation and tracking events.
+  - Established ops & growth processes: onboarding, SLAs, campaigns and retention flows.
+- Impact:
+  - Supported multi-city operations with standardized merchant onboarding (placeholder).
+  - Improved operational metrics for fulfillment and retention (placeholder).
+
+Ambar / Autodoc — Tech Lead (Apr 2025 — Oct 2025, Hybrid; allocated to AUTODOC)
+
+- What: Maintenance and evolution of legacy Laravel/PHP systems with critical integrations.
+- Role: Tech lead responsible for architecture, team coordination and legacy refactors.
+- Stack: Laravel (legacy), Python, AWS (SQS/SNS), MySQL
+- Highlights:
+  - Led stabilization of queued workflows and critical job processing.
+  - Drove incremental refactors to reduce technical debt and improve testability.
+  - Coordinated API integrations and observability for production systems.
+  - Established runbooks and incident playbooks for core processes.
+- Impact:
+  - Reduced recurring incidents in critical flows (placeholder).
+
+Seara — Tech Lead (Jun 2024 — Mar 2025, São Paulo / Hybrid)
+
+- What: Technical lead for a multi-property digital ecosystem (hub + verticals: seara.com.br, Seara Gourmet, Seara International).
+- Role: Led architecture, performance and governance across properties.
+- Stack: PHP, custom WordPress codebase, caching layers, CDN, monitoring
+- Highlights:
+  - Built and maintained a tailored WordPress codebase (no off-the-shelf theme/plugins) with reusable components.
+  - Optimized Core Web Vitals, layered caching and asset pipelines for high traffic.
+  - Designed API contracts and resilient integrations for content and commerce.
+  - Implemented engineering standards, code review processes and release governance.
+- Impact:
+  - Improved site performance and SEO fundamentals (placeholder).
+
+WAY.AG — Senior Fullstack Developer (Dec 2023 — Jan 2025)
+
+- What: Fullstack engineering across backend, frontend and data/AI integrations.
+- Role: Backend-focused delivery, API design and data engineering.
+- Stack: Python, Node.js, PostgreSQL, Redis
+- Highlights:
+  - Built REST/GraphQL APIs and scalable backend components.
+  - Implemented ML/AI prototypes and data pipelines for predictive features.
+  - Owned CI/CD pipelines and deployment automation.
+
+Brightdome — Backend Developer (Jan 2023 — Jan 2025, Remote)
+
+- What: Backend systems, APIs and integrations for product features.
+- Role: Implemented scalable services and observability improvements.
+- Stack: Node.js, Python, Docker
+
+W Center — Web Developer (Jan 2021 — Dec 2022)
+
+- What: Internal applications including a customer loyalty app and ERP integrations.
+- Role: Fullstack delivery, automation and systems maintenance.
+
+Innovativa Tecnologia — Fullstack Developer (Jun 2017 — Dec 2022)
+
+- What: End-to-end development for bespoke client systems and platforms.
+- Role: Fullstack engineering, integrations and cloud deployments.
+
+---
+
+**Experience Summary (table)**
+
+| Company | Role | Period | Focus |
+|---|---|---:|---|
+| Scalegrid | CTO / Tech Lead | Feb 2025 — present | Multi-tenant SaaS, integrations |
+| RemédiosJÁ | Founder / CTO | Mar 2023 — present | Marketplace, mobile + admin |
+| Ambar / Autodoc | Tech Lead | Apr 2025 — Oct 2025 | Legacy PHP, queues, AWS |
+| Seara | Tech Lead | Jun 2024 — Mar 2025 | Multi-platform, performance |
+| WAY.AG | Senior Fullstack | Dec 2023 — Jan 2025 | APIs, data/AI |
+| Brightdome | Backend Dev | Jan 2023 — Jan 2025 | Services, observability |
+| W Center | Web Dev | Jan 2021 — Dec 2022 | Internal apps, ERP |
+| Innovativa | Fullstack Dev | Jun 2017 — Dec 2022 | Custom systems |
+
+---
+
+**Tech Stack**
+
+- Backend: PHP (Laravel), Python (FastAPI), Node.js
+- Frontend / Mobile: Vue.js, Flutter
+- Data / AI: PostgreSQL, MySQL, Redis, Elasticsearch, basic NLP
+- DevOps / Cloud: AWS (EC2, ECS, SQS, SNS), Docker, CI/CD, Terraform (placeholder)
+- Integrations: REST APIs, Webhooks, Queueing, WhatsApp API, SPTrans
+
+---
+
+**Leadership & Product Approach**
+
+- Lead with technical discovery, rapid prototypes and measurable trade-offs.
+- Prioritize reliability: SLOs, observability, structured incident response and postmortems.
+- Translate business goals into roadmaps, KPIs and delivery milestones.
+- Build engineering culture: standards, reviews, mentoring and hiring practices.
+
+---
+
+**Public speaking / Content / Community**
+
+- Placeholder for talks, articles and workshops — add titles, dates and links here.
+
+---
+
+**How to use this repository**
+
+- This repo contains a living CV/portfolio (`README.md`).
+- Suggestion: add `resume.pdf`, `portfolio/` (case studies), and `diagrams/` for architecture artifacts.
+
+---
+
+**Contact**
+
+- Email: <EMAIL> (placeholder)
+- Phone: <PHONE> (placeholder)
+- LinkedIn: https://www.linkedin.com/in/wendeelm/
+- Portfolio: <https://your-portfolio.example> (placeholder)
+
+---
+
+If you want, I can:
+
+- produce a formatted `resume.pdf` from this content;
+- generate one-page case-study PDFs for each project listed.
+
+**Let’s talk about leading platform strategy, product delivery and engineering teams.**
 
 ---
 
