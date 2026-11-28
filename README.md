@@ -1,395 +1,71 @@
-Wendeel Marinho — Product & Engineering Leader (CTO / Tech Lead) 🚀
-
-> Architecting scalable platforms, driving product delivery and operational excellence. Open to CTO / Head of Product / Tech Lead roles.
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-F95321?logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI--CD-blue) ![APIs](https://img.shields.io/badge/APIs-lightgrey) ![Data/AI](https://img.shields.io/badge/Data%2FAI-purple)
-
----
-
-**Executive Summary (EN)**
-
-- Product & Engineering leader who designs resilient architectures, drives product delivery, and scales teams and platforms to production-grade reliability.
+# Hi, I'm Wendeel
 
-**Resumo Executivo (PT-BR)**
+I'm a software engineer from São Paulo, Brazil. I've been shipping production software since 2017: backends, APIs and the platforms underneath them, mostly in PHP/Laravel, TypeScript and Python. I founded [AIUBY](https://aiuby.com), a software engineering platform with governed AI, and [RemédiosJÁ](https://remediosja.com.br), a pharmacy delivery marketplace. I'm also CTO of [Ordanis](https://ordanis.com.br), a modular multi-tenant B2B SaaS.
 
-- Líder de Produto & Engenharia com foco em arquitetura, entrega orientada a métricas e governança técnica para plataformas de alta disponibilidade.
+## What I'm working on
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/request-path-dark.svg">
+  <img src="assets/request-path-light.svg" alt="Lyren request path: endpoint, principal, quota and spend cap, provider router, OCI or local llama.cpp, metering" width="300" align="right">
+</picture>
 
-**Core Offerings**
+Most of my time goes into the plumbing behind AI products. That means routing model calls across providers, tying every token to the person who spent it and to what it cost, and keeping agents on a short leash.
 
-- Architecture & Scalability — multi-tenant systems, tenancy isolation, RBAC, feature-gating.
-- Product execution & delivery — roadmaps, OKRs, prioritization, and shipping measurable outcomes.
-- Engineering excellence — CI/CD, observability, incident response, and SLO-driven reliability.
-- Integrations & platforms — event-driven integration layers, webhooks, queues, connectors.
-- Team leadership & governance — hiring, mentoring, code standards, and cross-functional alignment.
-
----
-
-**Selected Work / Case Studies**
-
-Scalegrid — Chief Technology Officer | Tech Lead / Senior Engineer (Feb 2025 — present, São Paulo / Remote)
+I do that work in the open in **[Lyren](https://github.com/WendeelMarinho/lyren)**, an AI platform on Oracle Cloud Infrastructure that serves a small group of named people. It has:
 
-- What: Modular, multi-tenant B2B management SaaS with an add-on marketplace and plan-based module activation.
-- Role: Owned product architecture, core platform design and delivery across modules.
-- Stack: Node.js, Laravel integrations, PostgreSQL, Redis, Docker, AWS
-- Highlights:
-  - Designed tenant isolation, RBAC, audit trail and feature-gating for account-level governance.
-  - Implemented event-driven integrations layer (webhooks + connectors) for external sync and automation.
-  - Delivered cross-module primitives (Projects, CRM, Accounting, HRM, POS) ensuring data integrity and reporting.
-  - Built real-time internal collaboration (direct/group messaging) with attachment handling.
-  - Implemented subscription & billing flows for modular monetization and tier controls.
-  - Instituted CI/CD, structured logging and operational visibility for safe releases.
-- Impact:
-  - Enabled marketplace-based upsell and modular revenue paths (placeholder).
-  - Reduced release incident rate by (ex.: X%) (placeholder).
+- an OpenAI-compatible API with streaming
+- per-person keys and quotas
+- spend caps that fail closed when a price is unknown
+- a record/replay cache for model calls
+- an evaluation harness with frozen task sets
 
-RemédiosJÁ — Founder / CTO (Mar 2023 — present, São Paulo / Remote)
+The README says exactly what works and what doesn't yet.
 
-- What: Pharmacy delivery marketplace (multi-app: Client, Merchant, Courier) operating across multiple cities.
-- Role: Founder; led product, architecture, engineering and operations.
-- Stack: Laravel, Vue, Flutter, Firebase, MySQL, Docker, AWS
-- Highlights:
-  - Architected end-to-end marketplace: mobile apps + admin panels + APIs.
-  - Delivered 3 mobile apps and admin panels covering catalog, checkout, routing, refunds and support.
-  - Built multi-tenant / multi-zone rules, store availability and catalog governance per merchant.
-  - Integrated payment gateways, Firebase auth/FCM, geolocation and tracking events.
-  - Established ops & growth processes: onboarding, SLAs, campaigns and retention flows.
-- Impact:
-  - Supported multi-city operations with standardized merchant onboarding (placeholder).
-  - Improved operational metrics for fulfillment and retention (placeholder).
+I write down every non-obvious decision as an ADR. They're the closest thing I have to a blog:
 
-Ambar / Autodoc — Tech Lead (Apr 2025 — Oct 2025, Hybrid; allocated to AUTODOC)
+<!-- NOTES:START -->
+| # | Decision |
+| --- | --- |
+| 0010 | [**Direct password sign-up, restricted to declared addresses**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0010-direct-password-sign-up.md) |
+| 0009 | [**Google sign-in exchanges an identity for a principal-bound token**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0009-google-sign-in.md) |
+| 0008 | [**Streaming: what a started response can and cannot do**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0008-streaming.md) |
+| 0007 | [**A provider router, and local inference as a privacy boundary**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0007-provider-router-and-local-boundary.md) |
+| 0006 | [**An API key identifies a person, not merely access**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0006-principals-not-api-keys.md) |
+| 0005 | [**The hard spend cap lives in Lyren, not in an OCI budget**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0005-spend-control-in-process.md) |
+| 0004 | [**Record/replay of model calls is infrastructure, not optimisation**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0004-record-replay-cache.md) |
+| 0003 | [**Model availability is empirical, never read from the catalog**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0003-empirical-model-availability.md) |
+| 0002 | [**One durable runtime (LangGraph), not LangGraph plus Temporal**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0002-single-durable-runtime.md) |
+| 0001 | [**Modular monolith, not microservices**](https://github.com/WendeelMarinho/lyren/blob/main/docs/decisions/0001-modular-monolith.md) |
+<!-- NOTES:END -->
 
-- What: Maintenance and evolution of legacy Laravel/PHP systems with critical integrations.
-- Role: Tech lead responsible for architecture, team coordination and legacy refactors.
-- Stack: Laravel (legacy), Python, AWS (SQS/SNS), MySQL
-- Highlights:
-  - Led stabilization of queued workflows and critical job processing.
-  - Drove incremental refactors to reduce technical debt and improve testability.
-  - Coordinated API integrations and observability for production systems.
-  - Established runbooks and incident playbooks for core processes.
-- Impact:
-  - Reduced recurring incidents in critical flows (placeholder).
+## Open source
 
-Seara — Tech Lead (Jun 2024 — Mar 2025, São Paulo / Hybrid)
+I read other people's code closely and report what I find, with the file, the line and a way to reproduce it. I'm especially interested in LLM gateways, LLM telemetry and agent tooling, and I'd like to help maintain projects in that space. Recent upstream work:
 
-- What: Technical lead for a multi-property digital ecosystem (hub + verticals: seara.com.br, Seara Gourmet, Seara International).
-- Role: Led architecture, performance and governance across properties.
-- Stack: PHP, custom WordPress codebase, caching layers, CDN, monitoring
-- Highlights:
-  - Built and maintained a tailored WordPress codebase (no off-the-shelf theme/plugins) with reusable components.
-  - Optimized Core Web Vitals, layered caching and asset pipelines for high traffic.
-  - Designed API contracts and resilient integrations for content and commerce.
-  - Implemented engineering standards, code review processes and release governance.
-- Impact:
-  - Improved site performance and SEO fundamentals (placeholder).
+<!-- UPSTREAM:START -->
+| Date | Project | | Contribution | Status |
+| --- | --- | --- | --- | --- |
+| Nov 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [usage analytics CLI reports 0 tokens for every provider — reads field names the API does not return](https://github.com/cheaper-inference/OmniRoute/issues/18888) | fixed upstream |
+| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [fix(api): combo argument is silently ignored in MCP route_request and A2A message/send, but reported in routing telemetry](https://github.com/cheaper-inference/OmniRoute/issues/17188) | fixed upstream |
+| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [question: Docs present src/domain/policyEngine.ts as the live policy layer, but it is unreachable from the request path](https://github.com/cheaper-inference/OmniRoute/issues/17187) | open |
+| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [fix(backend): Dead branch in runMigrations: insertDefaultDatabaseSettings() is unreachable (name never carries the numeric prefix)](https://github.com/cheaper-inference/OmniRoute/issues/17186) | fixed upstream |
+| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [docs: Stale ACTIVATION NOTE in toolCardinality.ts claims the filter is not wired, but it is](https://github.com/cheaper-inference/OmniRoute/issues/17185) | fixed upstream |
+<!-- UPSTREAM:END -->
 
-WAY.AG — Senior Fullstack Developer (Dec 2023 — Jan 2025)
+Things I maintain:
 
-- What: Fullstack engineering across backend, frontend and data/AI integrations.
-- Role: Backend-focused delivery, API design and data engineering.
-- Stack: Python, Node.js, PostgreSQL, Redis
-- Highlights:
-  - Built REST/GraphQL APIs and scalable backend components.
-  - Implemented ML/AI prototypes and data pipelines for predictive features.
-  - Owned CI/CD pipelines and deployment automation.
+| Project | What it is |
+| --- | --- |
+| [lyren](https://github.com/WendeelMarinho/lyren) | AI platform on OCI: OpenAI-compatible API, per-person principals, spend control, record/replay, evals (Python) |
+| [aiuby-engineering](https://github.com/WendeelMarinho/aiuby-engineering) | Agent harness for Claude Code (skills, hooks, review agents), derived from ECC with credit |
+| [aiuby-ai/sdk-agents](https://github.com/aiuby-ai/sdk-agents) | TypeScript SDK for agent evaluations with OpenTelemetry spans (Apache-2.0) |
+| [aiuby-ai/sdk-js](https://github.com/aiuby-ai/sdk-js) | TypeScript feature-flag and runtime-config SDK built on OpenFeature (Apache-2.0) |
+| [mobilizasp](https://github.com/WendeelMarinho/mobilizasp) | WhatsApp bot that answers São Paulo bus questions from live SPTrans data |
 
-Brightdome — Backend Developer (Jan 2023 — Jan 2025, Remote)
+## Previously
 
-- What: Backend systems, APIs and integrations for product features.
-- Role: Implemented scalable services and observability improvements.
-- Stack: Node.js, Python, Docker
+I've been a tech lead at [Seara](https://www.seara.com.br) (a multi-property web platform built for high traffic) and on legacy Laravel and AWS queue systems for Autodoc. Before that I was a senior full-stack engineer at WAY.AG, and spent several years building bespoke systems for clients.
 
-W Center — Web Developer (Jan 2021 — Dec 2022)
+You can find me on [LinkedIn](https://www.linkedin.com/in/wendeelm/).
 
-- What: Internal applications including a customer loyalty app and ERP integrations.
-- Role: Fullstack delivery, automation and systems maintenance.
-
-Innovativa Tecnologia — Fullstack Developer (Jun 2017 — Dec 2022)
-
-- What: End-to-end development for bespoke client systems and platforms.
-- Role: Fullstack engineering, integrations and cloud deployments.
-
----
-
-**Experience Summary (table)**
-
-| Company | Role | Period | Focus |
-|---|---|---:|---|
-| Scalegrid | CTO / Tech Lead | Feb 2025 — present | Multi-tenant SaaS, integrations |
-| RemédiosJÁ | Founder / CTO | Mar 2023 — present | Marketplace, mobile + admin |
-| Ambar / Autodoc | Tech Lead | Apr 2025 — Oct 2025 | Legacy PHP, queues, AWS |
-| Seara | Tech Lead | Jun 2024 — Mar 2025 | Multi-platform, performance |
-| WAY.AG | Senior Fullstack | Dec 2023 — Jan 2025 | APIs, data/AI |
-| Brightdome | Backend Dev | Jan 2023 — Jan 2025 | Services, observability |
-| W Center | Web Dev | Jan 2021 — Dec 2022 | Internal apps, ERP |
-| Innovativa | Fullstack Dev | Jun 2017 — Dec 2022 | Custom systems |
-
----
-
-**Tech Stack**
-
-- Backend: PHP (Laravel), Python (FastAPI), Node.js
-- Frontend / Mobile: Vue.js, Flutter
-- Data / AI: PostgreSQL, MySQL, Redis, Elasticsearch, basic NLP
-- DevOps / Cloud: AWS (EC2, ECS, SQS, SNS), Docker, CI/CD, Terraform (placeholder)
-- Integrations: REST APIs, Webhooks, Queueing, WhatsApp API, SPTrans
-
----
-
-**Leadership & Product Approach**
-
-- Lead with technical discovery, rapid prototypes and measurable trade-offs.
-- Prioritize reliability: SLOs, observability, structured incident response and postmortems.
-- Translate business goals into roadmaps, KPIs and delivery milestones.
-- Build engineering culture: standards, reviews, mentoring and hiring practices.
-
----
-
-**Public speaking / Content / Community**
-
-- Placeholder for talks, articles and workshops — add titles, dates and links here.
-
----
-
-**How to use this repository**
-
-- This repo contains a living CV/portfolio (`README.md`).
-- Suggestion: add `resume.pdf`, `portfolio/` (case studies), and `diagrams/` for architecture artifacts.
-
----
-
-**Contact**
-
-- Email: wendeelmarinho@gmail.com (placeholder)
-- Phone: +55 11 91124-2062 (placeholder)
-- LinkedIn: https://www.linkedin.com/in/wendeelm/
-- Portfolio: <https://your-portfolio.example> (placeholder)
-
----
-
-If you want, I can:
-
-- produce a formatted `resume.pdf` from this content;
-- generate one-page case-study PDFs for each project listed.
-
-**Let’s talk about leading platform strategy, product delivery and engineering teams.**
-
----
-
-**Executive Summary (EN)**
-
-- Product & Engineering leader with hands-on experience designing and scaling multi-platform systems, shipping product outcomes, and establishing engineering practices. Focus: architecture, delivery, integrations, and operational excellence.
-
-**Resumo Executivo (PT-BR)**
-
-- Líder de Produto & Engenharia com experiência prática em arquitetura, entrega e governança de plataformas multi-plataforma. Prioridade: escalabilidade, integrações e excelência operacional.
-
----
-
-**What I deliver**
-
-- **Architecture & Scalability:** design scalable systems, performance-driven refactors, and cost-aware cloud architecture.
-- **Product execution & delivery:** define roadmaps, convert goals into shipped outcomes, and align teams to metrics.
-- **Engineering excellence:** CI/CD, DevOps, observability, incident response, and reliability improvements.
-- **Integrations & platforms:** APIs, webhooks, queueing, third-party integrations and event-driven flows.
-- **Team leadership & governance:** hiring, mentoring, code reviews, OKRs, and cross-functional governance.
-
----
-
-**Selected Work / Case Studies**
-
-— RemédiosJÁ — marketplace de farmácias
-
-- O que é: marketplace de farmácias com apps móveis e painel administrativo, operação multi-cidade.
-- Meu papel: led engineering and product delivery for apps and admin panels.
-- Stack: Flutter, Laravel, Vue, MySQL, Docker, AWS
-- Highlights técnicos:
-  - Designed cross-platform mobile + admin architecture; optimized deployment flow.
-  - Implemented multi-city operations and tenant-aware routing.
-  - Hardened payment and order flows; added retries and queue-based processing.
-  - Built monitoring for order lifecycle and operational SLAs.
-- Impacto:
-  - Reduced order failure rate by (ex.: X%) (placeholder).
-  - Improved deployment cadence to (ex.: X/day) (placeholder).
-
-— Scalegrid — gestão empresarial & integrações
-
-- O que é: plataforma de gestão empresarial com integrações (webhooks, pixels, form capture).
-- Meu papel: architected integrations and led platform hardening.
-- Stack: Node.js, Laravel integrations, PostgreSQL, Redis, Docker, AWS
-- Highlights técnicos:
-  - Architected event-driven integration layer for webhooks and pixel capture.
-  - Built resilient retry and backoff for downstream systems.
-  - Owned data mapping and schema evolution strategies.
-  - Implemented logging, tracing and error classification.
-- Impacto:
-  - Increased integration success rate to (ex.: X%) (placeholder).
-  - Reduced mean-time-to-recover for integration incidents by (ex.: X%) (placeholder).
-
-— Autodoc (GD4 / GDFOR 2) — sistemas internos legados
-
-- O que é: sistemas internos em Laravel/PHP legado com integrações críticas (AWS, Firebase, filas).
-- Meu papel: led maintenance, migration planning, and critical-process stabilization.
-- Stack: Laravel / PHP (legacy), AWS (SQS, SNS), Firebase, MySQL
-- Highlights técnicos:
-  - Stabilized queued workflows for critical processes.
-  - Implemented incremental refactors to reduce technical debt.
-  - Integrated AWS services for scale and resiliency.
-  - Created runbooks and incident playbooks for core flows.
-- Impacto:
-  - Reduced incident frequency by (ex.: X%) (placeholder).
-  - Shortened processing time for critical jobs by (ex.: X%) (placeholder).
-
-— MobilizaSP — transporte público + WhatsApp
-
-- O que é: integração FastAPI com SPTrans e WhatsApp para operações de mobilidade.
-- Meu papel: owned backend architecture and delivery.
-- Stack: FastAPI, PostgreSQL, Redis, Docker, WhatsApp API, SPTrans APIs
-- Highlights técnicos:
-  - Built scalable FastAPI services and request orchestration for SPTrans.
-  - Integrated WhatsApp flows for user interaction and notifications.
-  - Implemented rate-limiting and queueing for upstream APIs.
-  - Added telemetry and SLA dashboards for operational teams.
-- Impacto:
-  - Improved request throughput by (ex.: X%) (placeholder).
-  - Increased user engagement via WhatsApp by (ex.: X%) (placeholder).
-
-— Smart Doc GD4 — documentação inteligente
-
-- O que é: solução de documentação inteligente com análise de dependências, resumos e diagramas de fila.
-- Meu papel: drove architecture and implementation of analysis pipelines.
-- Stack: Python, FastAPI, NLP tools, AWS, Docker
-- Highlights técnicos:
-  - Implemented dependency analysis and automated executive summaries.
-  - Generated queue diagrams and process visualizations.
-  - Built extract-transform pipelines for legacy doc sources.
-  - Established evaluation metrics for summary quality.
-- Impacto:
-  - Reduced manual documentation effort by (ex.: X%) (placeholder).
-  - Increased clarity for stakeholders on system dependencies (placeholder).
-
----
-
-**Experience Highlights**
-
-| Company | Role | Period | Focus |
-|---|---:|---:|---|
-| Seara | Engineering Lead / Consultant | (placeholder) | Multi-platform, e-commerce, performance |
-| Way.AG | Tech Lead / Architect | (placeholder) | Integrations, platform growth |
-| Brightdome | Senior Engineer | (placeholder) | Product delivery, APIs |
-| W Center | Engineering | (placeholder) | Custom platforms |
-| Innovativa | Engineering | (placeholder) | Startups & product delivery |
-| Autodoc / Ambar | Sr Engineer / Maintainer | (placeholder) | Legacy PHP, AWS integrations |
-
-Impact bullets (selective):
-
-- **Seara:** led multi-platform efforts across web and apps; maintained a custom codebase / tailored WordPress implementation; focus on performance, technical SEO and governance.
-- **Way.AG:** drove integration patterns, implemented event-driven flows and hardened reliability.
-- **Brightdome:** delivered API-first features and improved observability for core services.
-- **W Center / Innovativa:** led product delivery cycles and established engineering standards.
-- **Autodoc / Ambar:** reduced incidents in queue-processing and stabilized critical flows.
-
----
-
-**Tech Stack**
-
-- **Backend:** PHP (Laravel), Python (FastAPI), Node.js
-- **Frontend / Mobile:** Vue, Flutter, responsive web
-- **Data / AI:** PostgreSQL, MySQL, Redis, Elasticsearch, basic NLP pipelines
-- **DevOps / Cloud:** AWS (EC2, ECS, SQS, SNS), Docker, CI/CD, Terraform (placeholder)
-- **Databases / Search:** PostgreSQL, MySQL, Elasticsearch
-- **Integrations:** REST APIs, Webhooks, WebSockets, Payment gateways, WhatsApp, SPTrans
-
----
-
-**Leadership & Product**
-
-- Work style: lead discovery with technical prototypes, quantify trade-offs, define measurable roadmaps.
-- Decision-making: balance speed vs. maintainability; prefer iterative, testable changes.
-- Quality & reliability: enforce CI/CD, observability, SLOs and incident retrospectives.
-- Stakeholders: translate business goals into engineering milestones and measurable KPIs.
-
----
-
-**Public speaking / Content / Community**
-
-- Placeholder: talks, articles, and workshops — add links and dates here (placeholder).
-
----
-
-**How to use this repository**
-
-- This repo is a living portfolio and CV.
-- Edit this `README.md` to update summaries, add a PDF resume or case studies.
-- Recommended files to add: `resume.pdf`, `portfolio/` (project artifacts), `diagrams/` (architecture images).
-
----
-
-**Contact**
-
-- Email: wendeelmarinho@gmail.com (placeholder)
-- Phone: +55 11 91124-2062 (placeholder)
-- LinkedIn: https://www.linkedin.com/in/wendeelm/
-- Portfolio: <https://your-portfolio.example> (placeholder)
-
----
-
-If you'd like, I can:
-
-- produce a printable `resume.pdf` from this content;
-- generate one-page case-study PDFs for each project listed.
-
-**Let’s talk about building resilient platforms and delivering measurable product outcomes. Open to CTO / Head of Product & Engineering / Tech Lead opportunities.**
-<!-- README.md - Currículo Completo de Wendeel Marinho com todas as informações das 9 páginas -->
-
-<h1 align="center">Wendeel Marinho</h1>
-<p align="center"><strong>Desenvolvedor Fullstack Sênior</strong><br>Especialista em PHP, Node.js e Sistemas Escaláveis | IA, DevOps & Data Analytics<br>📍 São Paulo, SP, Brasil</p>
-<p align="center">📞 11911242062 | ✉️ wendeelmarinho@gmail.com<br>🔗 <a href="https://www.linkedin.com/in/wendeelm">LinkedIn</a> • 🌐 <a href="https://bit.ly/wendeelm">Site Pessoal</a></p>
-
----
-
-## 🧩 Principais Competências
-
-### Liderança Técnica & Arquitetura
-- Tech Leadership e mentoria de equipes
-- Arquitetura de sistemas distribuídos e microsserviços
-- Code Review e definição de padrões de desenvolvimento
-- Gestão técnica de roadmaps e priorização
-
-### Backend Development
-- PHP (Laravel, Lumen, Symfony, CodeIgniter)
-- Node.js (NestJS, Express.js, Fastify)
-- Python (Django, FastAPI, Flask)
-- APIs RESTful, GraphQL, WebSockets
-- Microserviços e serverless
-
-### Frontend Development
-- React.js com TypeScript
-- Vue.js (Vue 2/3, Nuxt.js)
-- JavaScript/ES6+ e TypeScript
-- HTML5, CSS3, SCSS, TailwindCSS
-- Flutter/Dart para mobile
-
-### Banco de Dados & Storage
-- MySQL, PostgreSQL
-- MongoDB, Redis
-- Elasticsearch
-- Migrations, indexação, query optimization
-
-### DevOps & Cloud
-- Docker, Kubernetes
-- AWS (EC2, S3, RDS, Lambda, SES, CloudWatch)
-- CI/CD (GitLab CI, GitHub Actions, Jenkins)
-- Nginx, Apache
-- Sentry, ELK Stack, Prometheus
-
-### Inteligência Artificial & Dados
-- OpenAI API e LLMs
-- Machine Learning com Python
-- Visualização e análise de dados
-- Automação com NLP e agentes inteligentes
-
-### Integrações & APIs
-- Stripe, PayPal, Mercado Pago
+<sub>The tables on this page are regenerated from GitHub every day.</sub>
