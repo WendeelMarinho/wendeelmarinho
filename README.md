@@ -45,6 +45,8 @@ I read other people's code closely and report what I find, with the file, the li
 <!-- UPSTREAM:START -->
 | Date | Project | | Contribution | Status |
 | --- | --- | --- | --- | --- |
+| Nov 2026 | [jmrplens/gitlab-mcp-server](https://github.com/jmrplens/gitlab-mcp-server) | PR | [docs: point CONTRIBUTING.md's agent and skill catalog link at CLAUDE.md](https://github.com/jmrplens/gitlab-mcp-server/pull/1932) | open PR |
+| Nov 2026 | [open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai) | PR | [fix(portkey): record semconv finish reasons](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1140) | open PR |
 | Nov 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [usage analytics CLI reports 0 tokens for every provider — reads field names the API does not return](https://github.com/cheaper-inference/OmniRoute/issues/18888) | fixed upstream |
 | Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [fix(api): combo argument is silently ignored in MCP route_request and A2A message/send, but reported in routing telemetry](https://github.com/cheaper-inference/OmniRoute/issues/17188) | fixed upstream |
 | Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [question: Docs present src/domain/policyEngine.ts as the live policy layer, but it is unreachable from the request path](https://github.com/cheaper-inference/OmniRoute/issues/17187) | open |
