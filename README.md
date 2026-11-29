@@ -45,13 +45,14 @@ I read other people's code closely and report what I find, with the file, the li
 <!-- UPSTREAM:START -->
 | Date | Project | | Contribution | Status |
 | --- | --- | --- | --- | --- |
-| Nov 2026 | [jmrplens/gitlab-mcp-server](https://github.com/jmrplens/gitlab-mcp-server) | PR | [docs: point CONTRIBUTING.md's agent and skill catalog link at CLAUDE.md](https://github.com/jmrplens/gitlab-mcp-server/pull/1932) | open PR |
+| Nov 2026 | [open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai) | Issue | [[google-genai] gen_ai.provider.name is "gemini"/"vertex_ai" instead of "gcp.gemini"/"gcp.vertex_ai"](https://github.com/open-telemetry/opentelemetry-python-genai/issues/1142) | open |
+| Nov 2026 | [open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai) | PR | [fix(util-genai): omit zero cache tokens on remote agent invocation spans](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1141) | merged |
+| Nov 2026 | [open-telemetry/opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) | PR | [sdk: map OTEL_EXPORTER_OTLP_PROTOCOL=http/json to the otlp_json_http exporter](https://github.com/open-telemetry/opentelemetry-python/pull/5982) | open PR |
+| Nov 2026 | [open-telemetry/opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python) | Issue | [Autoconfiguration rejects OTEL_EXPORTER_OTLP_PROTOCOL=http/json](https://github.com/open-telemetry/opentelemetry-python/issues/5981) | open |
+| Nov 2026 | [jmrplens/gitlab-mcp-server](https://github.com/jmrplens/gitlab-mcp-server) | PR | [docs: point CONTRIBUTING.md's agent and skill catalog link at CLAUDE.md](https://github.com/jmrplens/gitlab-mcp-server/pull/1932) | merged |
 | Nov 2026 | [open-telemetry/opentelemetry-python-genai](https://github.com/open-telemetry/opentelemetry-python-genai) | PR | [fix(portkey): record semconv finish reasons](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1140) | open PR |
 | Nov 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [usage analytics CLI reports 0 tokens for every provider — reads field names the API does not return](https://github.com/cheaper-inference/OmniRoute/issues/18888) | fixed upstream |
 | Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [fix(api): combo argument is silently ignored in MCP route_request and A2A message/send, but reported in routing telemetry](https://github.com/cheaper-inference/OmniRoute/issues/17188) | fixed upstream |
-| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [question: Docs present src/domain/policyEngine.ts as the live policy layer, but it is unreachable from the request path](https://github.com/cheaper-inference/OmniRoute/issues/17187) | open |
-| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [fix(backend): Dead branch in runMigrations: insertDefaultDatabaseSettings() is unreachable (name never carries the numeric prefix)](https://github.com/cheaper-inference/OmniRoute/issues/17186) | fixed upstream |
-| Oct 2026 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Issue | [docs: Stale ACTIVATION NOTE in toolCardinality.ts claims the filter is not wired, but it is](https://github.com/cheaper-inference/OmniRoute/issues/17185) | fixed upstream |
 <!-- UPSTREAM:END -->
 
 Things I maintain:
