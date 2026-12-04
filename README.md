@@ -45,14 +45,14 @@ I read other people's code closely and report what I find, with the file, the li
 <!-- UPSTREAM:START -->
 | Date | Project | | Contribution | Status |
 | --- | --- | --- | --- | --- |
+| Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): keep an unusable DiskStore directory from crashing the process](https://github.com/punkpeye/fastmcp/pull/604) | merged |
+| Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): return state only when the client sent one](https://github.com/punkpeye/fastmcp/pull/603) | merged |
 | Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | PR | [fix(server): reject a request with a null id instead of treating it as a notification](https://github.com/mark3labs/mcp-go/pull/1418) | open PR |
 | Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | Issue | [server: a request with "id": null is treated as a notification and never answered](https://github.com/mark3labs/mcp-go/issues/1417) | open |
 | Dec 2026 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | Issue | [[bedrock] invoke_model with Anthropic models does not record llm.token_count.total (and streaming drops cache tokens)](https://github.com/Arize-ai/openinference/issues/4502) | open |
 | Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(edge): send Allow with 405 responses](https://github.com/punkpeye/fastmcp/pull/586) | merged |
 | Dec 2026 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | Issue | [[bug] [litellm] llm.provider is not set for groq, fireworks_ai, together_ai, ollama and other well-known providers](https://github.com/Arize-ai/openinference/issues/4501) | fixed upstream |
 | Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(edge): answer -32600 for a JSON value that is not a request object](https://github.com/punkpeye/fastmcp/pull/585) | merged |
-| Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(edge): accept client responses with 202 and reject a null request id](https://github.com/punkpeye/fastmcp/pull/584) | merged |
-| Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | PR | [fix(server): reject a request with a null id instead of treating it as a notification](https://github.com/mark3labs/mcp-go/pull/1416) | closed |
 <!-- UPSTREAM:END -->
 
 Things I maintain:
