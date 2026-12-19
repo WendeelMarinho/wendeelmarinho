@@ -45,11 +45,11 @@ I read other people's code closely and report what I find, with the file, the li
 <!-- UPSTREAM:START -->
 | Date | Project | | Contribution | Status |
 | --- | --- | --- | --- | --- |
-| Dec 2026 | [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | PR | [Allow resetting the branch of a cron to the default branch](https://github.com/woodpecker-ci/woodpecker/pull/7758) | open PR |
-| Dec 2026 | [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | PR | [Fix cron id being ignored in the cli](https://github.com/woodpecker-ci/woodpecker/pull/7757) | open PR |
-| Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): return a failed upstream code exchange to the client](https://github.com/punkpeye/fastmcp/pull/701) | open PR |
-| Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | PR | [fix(client): try the protected resource metadata at the root](https://github.com/mark3labs/mcp-go/pull/1521) | open PR |
-| Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | Issue | [OAuth client never tries the protected resource metadata at the root](https://github.com/mark3labs/mcp-go/issues/1520) | open |
+| Dec 2026 | [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | PR | [Allow resetting the branch of a cron to the default branch](https://github.com/woodpecker-ci/woodpecker/pull/7758) | merged |
+| Dec 2026 | [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | PR | [Fix cron id being ignored in the cli](https://github.com/woodpecker-ci/woodpecker/pull/7757) | merged |
+| Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): return a failed upstream code exchange to the client](https://github.com/punkpeye/fastmcp/pull/701) | merged |
+| Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | PR | [fix(client): try the protected resource metadata at the root](https://github.com/mark3labs/mcp-go/pull/1521) | merged |
+| Dec 2026 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | Issue | [OAuth client never tries the protected resource metadata at the root](https://github.com/mark3labs/mcp-go/issues/1520) | fixed upstream |
 | Dec 2026 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | PR | [fix(bedrock): record total token count for Claude InvokeModel](https://github.com/Arize-ai/openinference/pull/4638) | merged |
 | Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): keep an unusable DiskStore directory from crashing the process](https://github.com/punkpeye/fastmcp/pull/604) | merged |
 | Dec 2026 | [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) | PR | [fix(auth): return state only when the client sent one](https://github.com/punkpeye/fastmcp/pull/603) | merged |
